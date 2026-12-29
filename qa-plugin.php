@@ -2,15 +2,15 @@
 
 /*
 	Plugin Name: Prevent Simultaneous Edits
-	Plugin URI: https://github.com/echteinfachtv/q2a-prevent-simultaneous-edits
+	Plugin URI: https://github.com/GATEOverflow/q2a-prevent-simultaneous-edits
 	Plugin Description: Prevents simultaneous post edits by your users
-	Plugin Version: 0.1
+	Plugin Version: 0.2
 	Plugin Date: 2013-01-28
-	Plugin Author: q2apro.com
+	Plugin Author: q2apro.com, GATE Overflow
 	Plugin Author URI: http://www.q2apro.com/
 	Plugin License: GPLv2
 	Plugin Minimum Question2Answer Version: 1.5
-	Plugin Update Check URI: https://raw.github.com/echteinfachtv/q2a-prevent-simultaneous-edits/master/qa-plugin.php
+	Plugin Update Check URI: https://raw.githubusercontent.com/GATEOverflow/q2a-prevent-simultaneous-edits/master/qa-plugin.php
 */
 
 
