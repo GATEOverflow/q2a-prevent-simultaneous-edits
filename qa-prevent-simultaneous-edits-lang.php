@@ -6,9 +6,14 @@
 */
 
 	return array(
-		// alert message
-		'post_edited_by' => 'This post is currently edited by',	// DE: Dieser Beitrag wird gerade bearbeitet von
-		'try_again_later' => 'Please try again in 10 minutes.',	// DE: Bitte versuch es in 10 Minuten noch einmal.
+		'post_edited_by' => 'This post is currently being edited by',
+		'editing_now' => '^1 is editing this post right now (active ^2 seconds ago).',
+		'wait_auto' => 'The editor opens here automatically as soon as they save, cancel or close it.',
+		'edit_anyway' => 'Edit anyway',
+		'edit_anyway_note' => 'If they save first, your save is refused and your text is kept so you can re-apply it.',
+		'back' => 'Back to the post',
+		'changed_meanwhile' => 'This post was changed by ^ after you opened the editor, so your edit was not saved (it would have undone their change). Your text is still below: copy what you need, reload the page to see the latest version, and edit again.',
+		'someone' => 'someone',
 	);
 
 

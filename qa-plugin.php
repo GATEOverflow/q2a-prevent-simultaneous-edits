@@ -27,6 +27,11 @@
 
 	// admin module, only used to create database table
 	qa_register_plugin_module('module', 'qa-prevent-simultaneous-edits-module.php', 'qa_prevent_simultaneous_edits_module', 'Create Table for Simultaneous Edits');
+
+	// save guard (refuses saves over a newer change), lock release on save, and the lock API used by the editor page
+	qa_register_plugin_module('filter', 'qa-prevent-simultaneous-edits-guard.php', 'qa_prevent_simultaneous_edits_filter', 'Simultaneous Edits Save Guard');
+	qa_register_plugin_module('event', 'qa-prevent-simultaneous-edits-guard.php', 'qa_prevent_simultaneous_edits_event', 'Simultaneous Edits Lock Release');
+	qa_register_plugin_module('page', 'qa-prevent-simultaneous-edits-guard.php', 'qa_prevent_simultaneous_edits_page', 'Simultaneous Edits Lock API');
 	
 	
 /*

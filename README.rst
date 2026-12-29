@@ -60,3 +60,17 @@ If you use the plugin:
 
 .. _Question2Answer-Forum: http://www.question2answer.org/qa/
 
+
+GATE Overflow changes (2026-12)
+===============================
+
+* The edit lock lives only while the editor page is open: the page renews it every 30 s and
+  releases it on save, cancel or close; an abandoned lock expires after 90 s (was a fixed
+  10 minutes from opening the editor, even after saving).
+* Taking a lock is a single atomic statement on an InnoDB table keyed by post, so two editors
+  opening the editor together cannot both get it.
+* Others see "X is editing this post right now" with automatic opening of the editor once it is
+  free, and an "Edit anyway" option. Answers are covered as well as questions.
+* Saving is guarded independently of the lock: the edit form carries a fingerprint of the post,
+  and a save over a change made after the editor was opened is refused (the typed text is
+  kept). A per-post MySQL named lock serialises simultaneous saves.
